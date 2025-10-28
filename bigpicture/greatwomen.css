@@ -1,0 +1,30 @@
+html{
+    height: 100%;
+    width: 99%;
+}
+
+#women_body, #women_list{
+    background-color: pink;
+    padding: 15px 0px 15px 10px;
+    /* text-align: center; */
+}
+
+#women_list{
+    text-align: center;
+}
+
+#women_list li{
+    list-style-type: none;
+    padding-bottom: 5px;
+}
+
+#women_list a{
+    text-decoration: none;
+    color: rgb(255, 255, 0);
+    text-shadow: 1px 1px rgb(0, 0, 0);
+}
+
+#women_list a:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 255, 0);
+}

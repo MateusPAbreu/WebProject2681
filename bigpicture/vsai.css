@@ -1,0 +1,30 @@
+#vsai_body{
+    display: flex;
+    flex-direction: row;
+    padding: 10px 0px 40px 0px;
+    background-color: pink;
+}
+
+#vsai_body img{
+    width: 500px;
+}
+
+#vsai_text{
+    width: 60%;
+    margin-right: 35px;
+}
+
+#vsai_body a{
+    text-decoration: none;
+    color: rgb(255, 255, 0);
+    text-shadow: 1px 1px rgb(0, 0, 0);
+}
+
+#vsai_body a:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 255, 0);
+}
+
+#vsai_text p{
+    margin-bottom: 10px;
+}
